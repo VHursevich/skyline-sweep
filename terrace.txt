@@ -1,0 +1,12 @@
+# Horizontal section in metres from west to east
+roof 0 3 10
+roof 4 22 4
+roof 10 14 4
+roof 23 25 12
+# Side of incoming light, rise, run, duration in minutes
+east 1 2 45
+east 1 1 90
+east 2 1 60
+west 2 1 60
+west 1 1 120
+west 1 2 60
